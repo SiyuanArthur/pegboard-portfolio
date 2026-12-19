@@ -1,0 +1,400 @@
+{
+  "baseURL": "https://zelinguan.com/",
+  "files": [
+    {
+      "path": "media/audio/lizzy-mixdown.mp3",
+      "bytes": 13014967,
+      "sha256": "5f1d299e0624c1fcfa8ac7dafa48d5da0358e270a554e65cba1fc30139162daf"
+    },
+    {
+      "path": "media/audio/rewriting-the-ending.mp3",
+      "bytes": 12998247,
+      "sha256": "3d0b96d5fcc17c77d7d1fee933aa087aa0a009c2e94c40240ca429729039d9b6"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/index.m3u8",
+      "bytes": 1847,
+      "sha256": "76bcbc6b8dd3f7cb47df842efa7e8a0750370f2c4ecad7f152551103537da3af"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-000.ts",
+      "bytes": 2352256,
+      "sha256": "70f460a90a89e95dd5c3ad064d793780bd8c444293cc593ea2368b02de714448"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-001.ts",
+      "bytes": 2244532,
+      "sha256": "0a601dbbb8d0442ccbf5c35055675565104362be2c767360ce5957d73f8dadbd"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-002.ts",
+      "bytes": 2326876,
+      "sha256": "64d701df30cd50cdf83e5aef4c35b9b395e724dc304c4567e21b0f14ab91ef3f"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-003.ts",
+      "bytes": 2352068,
+      "sha256": "17606bc00a561d1f2c162c77b6819642bb1a8d7bb0f260a6600c050643660a69"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-004.ts",
+      "bytes": 2243216,
+      "sha256": "a8e927873f36966f77243e7428c289f08e99341bd6160c020312c7188958d8e5"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-005.ts",
+      "bytes": 2354324,
+      "sha256": "0c52e6d08e9ff645b084e562a48fbbdd6e8bac29b5fda6fd06ebd56ec8f8f132"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-006.ts",
+      "bytes": 2249044,
+      "sha256": "2462284e90056aed9e15306e28618d46748502a375fe8edb6a6e062255d0510e"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-007.ts",
+      "bytes": 1790888,
+      "sha256": "e8691a773e3f875fd6ebf83ceacc4c091214935940eccf62869e3b99b6a5e026"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-008.ts",
+      "bytes": 1000724,
+      "sha256": "21764c47222a50e40549295e7d678fe7a8d7ee2cc4174288c71f16d83e831a36"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-009.ts",
+      "bytes": 962372,
+      "sha256": "12ae2aa02fd5eb50fe9bed3339058d96a6dd30caa5557c0630a134f87a973a34"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-010.ts",
+      "bytes": 1635412,
+      "sha256": "b5bd1b586c899e5727c349e4f1512e55112a0c35d5a32b5d5eca8b6924dbc142"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-011.ts",
+      "bytes": 2230056,
+      "sha256": "75bf3b73b16b06e8d1c09ebe849dd9ecd59218bd9b27b010b8bcda4e0dffb4a7"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-012.ts",
+      "bytes": 2080032,
+      "sha256": "70a8e73d8f2582119016fa16a5d3af3f19ed355bb93c13de9257389fe3911008"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-013.ts",
+      "bytes": 2320296,
+      "sha256": "ed9e73974ffc748ebbd1ee42d6f53b381de13b6842fd1f1862815ef9bdf9b9d7"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-014.ts",
+      "bytes": 2311836,
+      "sha256": "40d3c9862d5025ecf36c114f46f8988aff55fdf433fd749f9aec61b416160786"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-015.ts",
+      "bytes": 2086424,
+      "sha256": "f8341696e823b4d11bccd63965da16f153d15b038689e3018eacf60ac0aa0df4"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-016.ts",
+      "bytes": 2257692,
+      "sha256": "06b75522ceead23fb40e5f6ed21746b55545c717192f0b02c1277a1f9160df07"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-017.ts",
+      "bytes": 2259760,
+      "sha256": "689b1a15debb51c910f3812d4c2a4d44700a46bf118fa8219ba3edfba081e91b"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-018.ts",
+      "bytes": 2280628,
+      "sha256": "4ed298291a0e17ecc523795e868a0e6e925b97b0f2062be1db5c50f8d8b7b357"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-019.ts",
+      "bytes": 2193772,
+      "sha256": "467a8dc66ce286026397237e84b2c365feab97e94c739e80ad7af611b55d5a30"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-020.ts",
+      "bytes": 2274236,
+      "sha256": "70a40abc4146106e0d8e2ea93fc1d3c31ea7cb51f711b777b9bccd724f2d2bcb"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-021.ts",
+      "bytes": 2250736,
+      "sha256": "70b74cbfc70b5d456ead0634aab539b0ebebb94031906604ba77f89cb0d52444"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-022.ts",
+      "bytes": 2319732,
+      "sha256": "46731bc74f40d3be16114d7222b0c53b8338af9f0279c25737bc4df5f02eab6b"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-023.ts",
+      "bytes": 2358272,
+      "sha256": "5936862750b7a2ab91d7ab906f8f8c6b179c3c3afae3198ec5eecd9ef9c0b890"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-024.ts",
+      "bytes": 2272920,
+      "sha256": "79e18e363dc95f7a21aa0137a3c9d81d0401a05003e2126a9b39b3bbf9c7ab76"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-025.ts",
+      "bytes": 2303000,
+      "sha256": "56ea75bbd506dadb1ab84a281a29a2cab33dd085d35f493f825fe3697424b1a7"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-026.ts",
+      "bytes": 2264836,
+      "sha256": "30c0e6fb1fd6a61f6b36c7a8ba16874600596037daeb3a82a3af12fea2f6b6be"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-027.ts",
+      "bytes": 2274800,
+      "sha256": "d18be09ab8c6ad06525ca19c7cff3c9988d6ea29cfb5f0b227fcb7cd047ae329"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-028.ts",
+      "bytes": 2300744,
+      "sha256": "5217ab3c2fb2b1daffc75f35f91774b45980ee95896e3efef7df775b78ab6b93"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-029.ts",
+      "bytes": 2240584,
+      "sha256": "69a6b025b348b72ea6c0f3ac83e88040944063af3214bf9d2ad00dfe133d628c"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-030.ts",
+      "bytes": 2362972,
+      "sha256": "f99a95f1c1e66c1c5c7cc1fdb020c09ef1ad0cf7ce44cb74cdf98d557a064a3a"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-031.ts",
+      "bytes": 2359212,
+      "sha256": "42521c78985f27cb24bcf2c60d2174066cb18ceedb37c14c29f0f0a9a5179cfe"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-032.ts",
+      "bytes": 2347180,
+      "sha256": "daaab3b54f57453fa479d5a035bcf9c56577c6432928177c14bf25889a2ddd6d"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-033.ts",
+      "bytes": 2254872,
+      "sha256": "1f87d1da0220606a4cc3997fadfd0232e1826192b26b4c8c35ae2e16e9748a70"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-034.ts",
+      "bytes": 2258444,
+      "sha256": "5dbfd777ebe1c0771ba7580d55d97399cc4c077fd57fa17531d8f8cdf7f78c10"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-035.ts",
+      "bytes": 2330448,
+      "sha256": "52feee7d9b377f27ebe7574548f8e530601249e47a1d1fdddbefeef395088d1a"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-036.ts",
+      "bytes": 2274048,
+      "sha256": "2beb708c601b0382b756a39dcca3866ae8db961fc27a26f2e1785cb95cdc713a"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-037.ts",
+      "bytes": 2373500,
+      "sha256": "faf933281cd0ad836e2b51ec2fae1e0ec2b859c8a0e502e2ecf6aba31b9a029f"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-038.ts",
+      "bytes": 2330072,
+      "sha256": "3a775f76af25167f1269d7d2722ff21ef140199a3d8941ffdaa13908466c129b"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-039.ts",
+      "bytes": 2312964,
+      "sha256": "55ea635ccbd8db84a52a6ed03978e33167f14e73c6fa7c2540f9d8d6cea97ebb"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-040.ts",
+      "bytes": 2247540,
+      "sha256": "e0a1eeb4e2ec0e03236f5ccc02329c8db11d051eee81bf5ce0b4285093ec516e"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-041.ts",
+      "bytes": 2360528,
+      "sha256": "0a8ebb1672e6a730b0986decc86527be9b36edfe303ae02b42ed7a34eae3273a"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-042.ts",
+      "bytes": 2207120,
+      "sha256": "7a0ac87cee2f6f142c9bd8a6b1202de1b441776c62ce76d755653b2fc903c2f7"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-043.ts",
+      "bytes": 1816456,
+      "sha256": "00b59fe1dc78c6bb5fa181c91a7260f52ce45b6e4dd6795edb913579e47a4cb7"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-044.ts",
+      "bytes": 1927000,
+      "sha256": "3af048a62df02aecc26122ca9cca55b7564558c25642bbf709d9f27334ef9f89"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-045.ts",
+      "bytes": 2245660,
+      "sha256": "6aba0601267666ef5cecbe2766f90eba7e37d337f5c9085eb2a084b97f2b9628"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-046.ts",
+      "bytes": 2182116,
+      "sha256": "6c819e51cac2463eed78805f82d33c0b8351a2535f07b00821ec2c857238de28"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-047.ts",
+      "bytes": 1910268,
+      "sha256": "6159e62d79905d31289dd05138f00afe1734316bf46f24b31808fc1dee385704"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-048.ts",
+      "bytes": 1601948,
+      "sha256": "06bc5588c7d8323a0476e41923125ccf3e0ed73b3250583b04122579a1bc8275"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-049.ts",
+      "bytes": 1683164,
+      "sha256": "ab7a4364d86aac73d063388e00549704fe5836cb7fdd61303971c25841a4aea0"
+    },
+    {
+      "path": "media/documentaries/documentary-01-v3/segment-050.ts",
+      "bytes": 471880,
+      "sha256": "e17203a91e28faeb1a2826e8e7a32ba1b02f6ebdc1ddcab0d69564c804464028"
+    },
+    {
+      "path": "media/documentaries/documentary-02/index.m3u8",
+      "bytes": 855,
+      "sha256": "b4a283c56831839dbc3e9a59d5497fa09c0fc55f1fbe0a1c1b9bf913d5a98c18"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-000.ts",
+      "bytes": 1824728,
+      "sha256": "f5e2ff07a2ca8bf588a3b3fe7aca02b17ec66c65ff25c0470c403ac12ab04894"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-001.ts",
+      "bytes": 1964412,
+      "sha256": "e6ef2cce000a766b191a4ddc1b182501443097feec1e20c8360e801a2e62fcf5"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-002.ts",
+      "bytes": 1930572,
+      "sha256": "9f388b828ddef6622178d445209a8ebd81fb288887d330186180d8aaa338db3e"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-003.ts",
+      "bytes": 1960840,
+      "sha256": "a38ebe96d61738491553956ee18d92d6004b8e013ab456e52bf107baf09e1f3f"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-004.ts",
+      "bytes": 1930760,
+      "sha256": "5a836d8ddeba792b6987297a655ec11048980937ac8e6f516e3262582b7b64da"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-005.ts",
+      "bytes": 1872480,
+      "sha256": "7016af4648f68a7da33658cda99b3e701605caadc4b60ceecd1d7ac9162abcc0"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-006.ts",
+      "bytes": 1891656,
+      "sha256": "3220c7a150bdf5002af62f6d2de51b2a85279050adb2bd16a0f8108385248441"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-007.ts",
+      "bytes": 1966856,
+      "sha256": "4cd5b7db7cfd29021d22cd7ea2269cd3dc86db50d4fa4bc563b8193d3b09642a"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-008.ts",
+      "bytes": 1985656,
+      "sha256": "fb4adb6598913cc6525019e88cf0a9da5009966e7da51b367b6de8f408a41789"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-009.ts",
+      "bytes": 1968924,
+      "sha256": "3ca556c4bd5c1ef31400ff728d10b82ff0ab43e42126cc151c364b8c0fbcdad1"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-010.ts",
+      "bytes": 1898988,
+      "sha256": "2d296ac6ae0ca69bd0c945b1368caa45bdb21b5ca23f7d51c624ea914450f553"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-011.ts",
+      "bytes": 1900868,
+      "sha256": "bd68c280e86aefab464dce1bc48ef01e8c78b87d3353860d9d85445690e9a986"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-012.ts",
+      "bytes": 984368,
+      "sha256": "82104052112a55666694c00b9cc8a7e96ce7978d4d45898e4e1c424da6d9dc14"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-013.ts",
+      "bytes": 1885264,
+      "sha256": "5dd92859f0cd0505250a122425f6a5782e3078ace63e1f212c1a20f0a94fa5b9"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-014.ts",
+      "bytes": 1990168,
+      "sha256": "5bbe0438f3f55660b4cdd7b0d53d3a8b1868239bb71eb4523ab403fe2ddbd607"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-015.ts",
+      "bytes": 1873420,
+      "sha256": "1301ae2dabd84a720e29a53ff57faab3bcf555bfb70dc2257f994a14a07ac186"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-016.ts",
+      "bytes": 2019684,
+      "sha256": "b2b1d76e596e2a35c46367217afd35b9a656721b9f8be95a0dab4bc1083460ee"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-017.ts",
+      "bytes": 1885264,
+      "sha256": "e4143d8a1167f0dc89efa87ec389605e6b72ed465e4b08f8610a1d16ed6647d0"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-018.ts",
+      "bytes": 1885640,
+      "sha256": "bb4ee99a8e9c1207bb6bde16d47d073cffad66b2542f322b4443767c6a077281"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-019.ts",
+      "bytes": 1870224,
+      "sha256": "c10a8cc9e395cc3af072db6a9887ba71fb8305e486d651354f1facb9111ab89c"
+    },
+    {
+      "path": "media/documentaries/documentary-02/segment-020.ts",
+      "bytes": 1186280,
+      "sha256": "3485c69d65af4cb1421447b920786172ce598b66591b9928d41be4a21986b3b9"
+    },
+    {
+      "path": "media/video/long-news.mp4",
+      "bytes": 23855692,
+      "sha256": "2c055457539584a52c6cf7a5cee68dbbeef1ff85613e5be3d853c924d8cdd7be"
+    },
+    {
+      "path": "media/video/short-news.mp4",
+      "bytes": 3154216,
+      "sha256": "43496beab69b7d61c1cb3fefbf8c7331e7aaf622e9acb2c3aa7eb146a964780d"
+    },
+    {
+      "path": "media/voxpop-online-learning/video.mp4",
+      "bytes": 6722373,
+      "sha256": "c4cd0d13e759ae4cda41b6bd6000053a1c35ee0200f5072c4542a28894d54a70"
+    }
+  ]
+}
